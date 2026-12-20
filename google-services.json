@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "66143430544",
+    "project_id": "distancetouch",
+    "storage_bucket": "distancetouch.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66143430544:android:76bcea7e96e63390fff515",
+        "android_client_info": {
+          "package_name": "com.distancetouch.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALn5T7dcvcuS3dXhGkt59odx4LeWNx6TU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
