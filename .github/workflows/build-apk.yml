@@ -13,11 +13,8 @@ jobs:
       - name: Распаковать проект
         run: unzip -q DistanceTouch_v4.zip
 
-      - name: google-services.json из секрета
-        working-directory: DistanceTouch
-        env:
-          GS: ${{ secrets.GOOGLE_SERVICES_JSON }}
-        run: printf '%s' "$GS" > app/google-services.json
+      - name: google-services.json из репозитория
+        run: cp google-services.json DistanceTouch/app/google-services.json
 
       - name: Постоянный debug-ключ
         env:
