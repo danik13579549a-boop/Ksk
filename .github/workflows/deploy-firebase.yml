@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Распаковать проект
-        run: unzip -q DistanceTouch_v4.zip
+        run: unzip -q "$(ls DistanceTouch_v*.zip | head -n1)"
 
       - uses: actions/setup-node@v4
         with:
