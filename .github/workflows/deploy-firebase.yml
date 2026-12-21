@@ -14,7 +14,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-
+      - name: Проверка секрета
+        env:
+          SA_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          echo "длина: ${#SA_JSON}"
+          printf '%s' "$SA_JSON" | head -c 40 | od -c | head -3
       - name: Deploy правил и сайта
         working-directory: DistanceTouch
         env:
